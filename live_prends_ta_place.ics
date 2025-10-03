@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ton Événement//FR
+BEGIN:VEVENT
+UID:live-instagram-20251012T200000Z
+DTSTAMP:20251002T120000Z
+DTSTART:20251012T180000Z
+DTEND:20251012T182000Z
+SUMMARY:LIVE - Prends ta Place 😎 ! Avec Manon 👩🏼 et Margot 👩🏽
+DESCRIPTION:Prends ta Place !\n\nPassionnée, Investie ET Reconnue à ta juste valeur ✔️\nTransforme ton ressenti intérieur > Transforme ta vie (Projets/Relations) !\n\n20min pour tester l’expérience :\n✔️ Identifie les ressentis inconscients qui t’empêchent de prendre ta juste place\n✔️ Test des outils redoutables pour les convertir en présence affirmée\n✔️ Repars avec une ressource pépite pour stabiliser ce changement
+LOCATION:Instagram Live (@manon.romand ou @margot_claissevictoire) : https://www.instagram.com/manon.romand?igsh=bzJ3OXI1bHJvendv , https://www.instagram.com/margot_claissevictoire?igsh=MXVzeW96dXllc3VweQ==
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Rappel : LIVE - Prends ta Place commence dans 1h !
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Rappel : LIVE - Prends ta Place commence dans 30min !
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Rappel : LIVE - Prends ta Place commence dans 10min !
+END:VALARM
+END:VEVENT
+END:VCALENDAR
